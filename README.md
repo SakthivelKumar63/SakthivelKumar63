@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Sakthivel
 
 🚀 **`Software Engineer | API Specialist | Backend Developer`**  
-📍 Chennai, India  
+<!-- 📍 Chennai, India   -->
 💼 3+ Years Experience in Enterprise API Integration & Travel Domain Solutions  
 
 ---
@@ -48,6 +48,7 @@ I enjoy solving complex integration problems, optimizing system performance, and
 <img align="left" alt="VS Code" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg"/>
 
 <br clear="left"/>
+<br/>
 
 ---
 
